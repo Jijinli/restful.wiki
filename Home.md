@@ -1,6 +1,9 @@
 1 装插件 yii2-oauth2-server (https://github.com/Filsh/yii2-oauth2-server/tree/7651db3198e073bb156494e36738b9036cc2eedd);
+
 2 在项目中新建一个restful文件,在配置文件中配置
-3配置index文件
+
+3 配置index文件
+
 require(__DIR__ . '/../../vendor/autoload.php');
 require(__DIR__ . '/../../vendor/yiisoft/yii2/Yii.php');
 
