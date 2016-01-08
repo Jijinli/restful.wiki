@@ -16,8 +16,8 @@ $config = yii\helpers\ArrayHelper::merge(
 
 在envvars-dev配置中<?php require_once 'ext/Encrypt.php';
 
-$_SERVER['DB_HOST']                    = '192.168.1.240';
-$_SERVER['DB_NAME']                    = 'mp_dev';
+$_SERVER['DB_HOST']               = '192.168.1.240';
+$_SERVER['DB_NAME']                = 'mp_dev';
 $_SERVER['DB_USER']                    = Encrypt::getStringByKey('DB_USER');
 $_SERVER['DB_PASS']                    = Encrypt::getStringByKey('DB_PASS');
 $_SERVER['REST_BASE_URL']              = 'http://127.0.0.1:8080/restful/web/v1';
