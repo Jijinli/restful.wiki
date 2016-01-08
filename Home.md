@@ -11,11 +11,10 @@ $config = yii\helpers\ArrayHelper::merge(
     require(__DIR__ . '/../../common/config/main.php'),
     require(__DIR__ . '/../config/restful.php')
 );
+
 安装插件 https://github.com/guzzle/guzzle
 
-在envvars-dev配置中
-<?php
-require_once 'ext/Encrypt.php';
+在envvars-dev配置中<?php require_once 'ext/Encrypt.php';
 
 $_SERVER['DB_HOST']                    = '192.168.1.240';
 $_SERVER['DB_NAME']                    = 'mp_dev';
