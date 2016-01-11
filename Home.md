@@ -16,6 +16,8 @@ $config = yii\helpers\ArrayHelper::merge(
 
 在envvars-dev配置中<?php require_once 'ext/Encrypt.php';
 
+4.参考文档 http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html?spm=0.0.0.0.TbQtUH
+
 $_SERVER['DB_HOST']               = '192.168.1.240';
 $_SERVER['DB_NAME']                = 'mp_dev';
 $_SERVER['DB_USER']                    = Encrypt::getStringByKey('DB_USER');
