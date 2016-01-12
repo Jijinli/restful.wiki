@@ -198,7 +198,7 @@ ubuntu 14.04
 # 安装SSL certificate
 Combine the two certificates (root certificates and intermediate certificate) change certificate owner to be root change it to be read only by root
 
->`cat 22b43cecd522d77.crt gd_bundle-g2-g1.crt >> star_bd_com.crt`
+`cat 22b43cecd522d77.crt gd_bundle-g2-g1.crt >> star_bd_com.crt`
 
 `chown root:root star_bd_com.crt`
 
