@@ -82,7 +82,7 @@ ubuntu 14.04
 
        `listen 80;`
 
-       `server_name  briteline.supernovacompanies.com;`
+       `server_name  dev.better.com;`
 
        `return 301 https://$host$request_uri;`
 
@@ -94,7 +94,7 @@ ubuntu 14.04
 
     `listen       443 default_server ssl;`
 
-    `server_name  briteline.supernovacompanies.com;`
+    `server_name  dev.better.com;`
 
     `ssl_certificate     /etc/ssl/star_supernovacompanies_com.crt;`
 
@@ -121,12 +121,12 @@ ubuntu 14.04
     }
 
     location /template/ {
-        alias /var/www/betterdebt/template/;
+        alias /var/www/bd/template/;
         index index.php index.html index.htm;
     }
 
     location /admin/ {
-        alias /var/www/betterdebt/backend/admin/;
+        alias /var/www/bd/backend/admin/;
         index index.php index.html index.htm;
     }
 
@@ -157,7 +157,7 @@ ubuntu 14.04
 
 
     location ~ ^/template.+.php$ {
-            alias /var/www/betterdebt/;
+            alias /var/www/bd/;
             #fastcgi_pass 127.0.0.1:9000;
             fastcgi_index index.php;
             fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -166,7 +166,7 @@ ubuntu 14.04
     }
 
     location ~ ^/admin/.*\.php$ {
-            alias /var/www/betterdebt/backend/;
+            alias /var/www/bd/backend/;
             include fastcgi_params;
             fastcgi_index index.php;
             fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -198,10 +198,10 @@ ubuntu 14.04
 # 安装SSL certificate
 Combine the two certificates (root certificates and intermediate certificate) change certificate owner to be root change it to be read only by root
 
-`cat 22b43cecd522d77.crt gd_bundle-g2-g1.crt >> star_supernovacompanies_com.crt`
+>`cat 22b43cecd522d77.crt gd_bundle-g2-g1.crt >> star_bd_com.crt`
 
-`chown root:root star_supernovacompanies_com.crt`
+`chown root:root star_bd_com.crt`
 
-`chown root:root star_supernovacompanies_com.key`
+`chown root:root star_bd_com.key`
 
-`mv star_supernovacompanies_com* /etc/ssl/`
+`mv star_bd_com* /etc/ssl/`
