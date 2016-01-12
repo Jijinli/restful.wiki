@@ -1,13 +1,13 @@
-新服务器启用初始化
+# 新服务器启用初始化
 
-服务器系统
+# 服务器系统
 ubuntu 14.04
 
-用sudo安装
+# 用sudo安装
 sudo -i
 
-更新源
-更新nginx源 （Jenny － 确认一下是否自动更新）
+# 更新源
+## 更新nginx源 （Jenny － 确认一下是否自动更新）
 
 vim /etc/apt/source.list
 加入
@@ -19,55 +19,56 @@ add-apt-repository ppa:ondrej/php5-5.6
 apt-get update
 apt-key adv --keyserver keyserver.ubuntu.com --recv-keys **********
 apt-get update
-需安装程序
+
+## 需安装程序
 apt-get install curl nginx php5-fpm php5-mysql php5-curl php5-mcrypt git
 
-curl
+## curl
 
 apt-get install curl
 
-nginx
+## nginx
 
 apt-get install nginx
 
-php-fpm
+## php-fpm
 
 apt-get install php5-fpm
 
-php-mysql
+## php-mysql
 
 apt-get install php5-mysql
 
-php-curl
+## php-curl
 
 apt-get install php5-curl
 
-php-mcrypt
+## php-mcrypt
 
 apt-get install php5-mcrypt
 
-git
+## git
 
 apt-get install git
 
-composer
+## composer
 
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/bin/composer
-nginx
-开启nginx
+# nginx
+## 开启nginx
 
 service nginx start
 
-热加载新配置
+## 热加载新配置
 
 nginx -s reload
 
-nginx 配置路径
+## nginx 配置路径
 
 /etc/nginx/sites-enabled/default 
 
-nginx 配置(参考)
+## nginx 配置(参考)
 
 server {
        listen 80;
@@ -173,7 +174,7 @@ server {
     #}
 }
 
-安装SSL certificate
+# 安装SSL certificate
 Combine the two certificates (root certificates and intermediate certificate) change certificate owner to be root change it to be read only by root
 
 cat 22b43cecd522d77.crt gd_bundle-g2-g1.crt >> star_supernovacompanies_com.crt
