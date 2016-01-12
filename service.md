@@ -1,15 +1,5 @@
 新服务器启用初始化
-qsun1999 edited this page 2 days ago · 8 revisions
- Pages 4
-Home
-BetterDebt开发相关的工具及相关规范
-新服务器启用初始化
-生产环境程序初始化文档
- Add a custom sidebar
-Clone this wiki locally
 
-	
- Clone in Desktop
 服务器系统
 ubuntu 14.04
 
@@ -182,6 +172,7 @@ server {
     #    deny  all;
     #}
 }
+
 安装SSL certificate
 Combine the two certificates (root certificates and intermediate certificate) change certificate owner to be root change it to be read only by root
 
